@@ -1,0 +1,457 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CC000003B00B1E5CAFE01337 /* MCWPApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000002B00B1E5CAFE01337 /* MCWPApp.swift */; };
+		CC000005B00B1E5CAFE01337 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000004B00B1E5CAFE01337 /* AppStore.swift */; };
+		CC000008B00B1E5CAFE01337 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000007B00B1E5CAFE01337 /* Models.swift */; };
+		CC00000AB00B1E5CAFE01337 /* CarePlanAndSF36.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000009B00B1E5CAFE01337 /* CarePlanAndSF36.swift */; };
+		CC00000EB00B1E5CAFE01337 /* AssessmentViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000DB00B1E5CAFE01337 /* AssessmentViews.swift */; };
+		CC000010B00B1E5CAFE01337 /* CFAAssessmentScale.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000FB00B1E5CAFE01337 /* CFAAssessmentScale.swift */; };
+		CC000013B00B1E5CAFE01337 /* ScalesAndSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000012B00B1E5CAFE01337 /* ScalesAndSupport.swift */; };
+		CC000016B00B1E5CAFE01337 /* CarePlanAndSF36Views.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000015B00B1E5CAFE01337 /* CarePlanAndSF36Views.swift */; };
+		CC000019B00B1E5CAFE01337 /* TrendsReportsAndReview.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000018B00B1E5CAFE01337 /* TrendsReportsAndReview.swift */; };
+		CC00001CB00B1E5CAFE01337 /* ImportExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00001BB00B1E5CAFE01337 /* ImportExport.swift */; };
+		CC00001FB00B1E5CAFE01337 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB00001EB00B1E5CAFE01337 /* Assets.xcassets */; };
+		CC000021B00B1E5CAFE01337 /* MCWP_ImportExport_Template.xlsx in Resources */ = {isa = PBXBuildFile; fileRef = BB000020B00B1E5CAFE01337 /* MCWP_ImportExport_Template.xlsx */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		8A428F942F96769C00F0447B /* MCWP Text Tool.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "MCWP Text Tool.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB000002B00B1E5CAFE01337 /* MCWPApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MCWPApp.swift; sourceTree = "<group>"; };
+		BB000004B00B1E5CAFE01337 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		BB000007B00B1E5CAFE01337 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		BB000009B00B1E5CAFE01337 /* CarePlanAndSF36.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarePlanAndSF36.swift; sourceTree = "<group>"; };
+		BB00000DB00B1E5CAFE01337 /* AssessmentViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssessmentViews.swift; sourceTree = "<group>"; };
+		BB00000FB00B1E5CAFE01337 /* CFAAssessmentScale.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CFAAssessmentScale.swift; sourceTree = "<group>"; };
+		BB000012B00B1E5CAFE01337 /* ScalesAndSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScalesAndSupport.swift; sourceTree = "<group>"; };
+		BB000015B00B1E5CAFE01337 /* CarePlanAndSF36Views.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarePlanAndSF36Views.swift; sourceTree = "<group>"; };
+		BB000018B00B1E5CAFE01337 /* TrendsReportsAndReview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendsReportsAndReview.swift; sourceTree = "<group>"; };
+		BB00001BB00B1E5CAFE01337 /* ImportExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportExport.swift; sourceTree = "<group>"; };
+		BB00001EB00B1E5CAFE01337 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BB000020B00B1E5CAFE01337 /* MCWP_ImportExport_Template.xlsx */ = {isa = PBXFileReference; lastKnownFileType = file; path = MCWP_ImportExport_Template.xlsx; sourceTree = "<group>"; };
+		BB000023B00B1E5CAFE01337 /* MCWPTool-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "MCWPTool-Bridging-Header.h"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8A428F912F96769C00F0447B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA000001B00B1E5CAFE01337 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				BB000002B00B1E5CAFE01337 /* MCWPApp.swift */,
+				BB000004B00B1E5CAFE01337 /* AppStore.swift */,
+			);
+			path = "App"; 
+			sourceTree = "<group>";
+		};
+		AA000006B00B1E5CAFE01337 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BB000007B00B1E5CAFE01337 /* Models.swift */,
+				BB000009B00B1E5CAFE01337 /* CarePlanAndSF36.swift */,
+			);
+			path = "Models"; 
+			sourceTree = "<group>";
+		};
+		AA00000CB00B1E5CAFE01337 /* Assessment */ = {
+			isa = PBXGroup;
+			children = (
+				BB00000DB00B1E5CAFE01337 /* AssessmentViews.swift */,
+				BB00000FB00B1E5CAFE01337 /* CFAAssessmentScale.swift */,
+			);
+			path = "Assessment"; 
+			sourceTree = "<group>";
+		};
+		AA000011B00B1E5CAFE01337 /* Scales */ = {
+			isa = PBXGroup;
+			children = (
+				BB000012B00B1E5CAFE01337 /* ScalesAndSupport.swift */,
+			);
+			path = "Scales"; 
+			sourceTree = "<group>";
+		};
+		AA000014B00B1E5CAFE01337 /* CarePlan */ = {
+			isa = PBXGroup;
+			children = (
+				BB000015B00B1E5CAFE01337 /* CarePlanAndSF36Views.swift */,
+			);
+			path = "CarePlan"; 
+			sourceTree = "<group>";
+		};
+		AA000017B00B1E5CAFE01337 /* Trends */ = {
+			isa = PBXGroup;
+			children = (
+				BB000018B00B1E5CAFE01337 /* TrendsReportsAndReview.swift */,
+			);
+			path = "Trends"; 
+			sourceTree = "<group>";
+		};
+		AA00001AB00B1E5CAFE01337 /* ImportExport */ = {
+			isa = PBXGroup;
+			children = (
+				BB00001BB00B1E5CAFE01337 /* ImportExport.swift */,
+			);
+			path = "ImportExport"; 
+			sourceTree = "<group>";
+		};
+		AA00000BB00B1E5CAFE01337 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				AA00000CB00B1E5CAFE01337 /* Assessment */,
+				AA000011B00B1E5CAFE01337 /* Scales */,
+				AA000014B00B1E5CAFE01337 /* CarePlan */,
+				AA000017B00B1E5CAFE01337 /* Trends */,
+				AA00001AB00B1E5CAFE01337 /* ImportExport */,
+			);
+			path = "Features"; 
+			sourceTree = "<group>";
+		};
+		AA00001DB00B1E5CAFE01337 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				BB00001EB00B1E5CAFE01337 /* Assets.xcassets */,
+				BB000020B00B1E5CAFE01337 /* MCWP_ImportExport_Template.xlsx */,
+			);
+			path = "Resources"; 
+			sourceTree = "<group>";
+		};
+		AA000022B00B1E5CAFE01337 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				BB000023B00B1E5CAFE01337 /* MCWPTool-Bridging-Header.h */,
+			);
+			path = "Supporting Files"; 
+			sourceTree = "<group>";
+		};
+		8A428F8B2F96769C00F0447B /* MCWP Text Tool (root) */ = {
+			isa = PBXGroup;
+			children = (
+				AA000001B00B1E5CAFE01337 /* App */,
+				AA000006B00B1E5CAFE01337 /* Models */,
+				AA00000BB00B1E5CAFE01337 /* Features */,
+				AA00001DB00B1E5CAFE01337 /* Resources */,
+				AA000022B00B1E5CAFE01337 /* Supporting Files */,
+				8A428F952F96769C00F0447B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8A428F952F96769C00F0447B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8A428F942F96769C00F0447B /* MCWP Text Tool.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8A428F932F96769C00F0447B /* MCWP Text Tool */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8A428F9F2F96769D00F0447B /* Build configuration list for PBXNativeTarget "MCWP Text Tool" */;
+			buildPhases = (
+				8A428F902F96769C00F0447B /* Sources */,
+				8A428F912F96769C00F0447B /* Frameworks */,
+				8A428F922F96769C00F0447B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "MCWP Text Tool";
+			packageProductDependencies = (
+			);
+			productName = "MCWP Text Tool";
+			productReference = 8A428F942F96769C00F0447B /* MCWP Text Tool.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8A428F8C2F96769C00F0447B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					8A428F932F96769C00F0447B = {
+						CreatedOnToolsVersion = 26.4;
+					};
+				};
+			};
+			buildConfigurationList = 8A428F8F2F96769C00F0447B /* Build configuration list for PBXProject "MCWP Text Tool" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8A428F8B2F96769C00F0447B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8A428F952F96769C00F0447B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8A428F932F96769C00F0447B /* MCWP Text Tool */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8A428F922F96769C00F0447B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC00001FB00B1E5CAFE01337 /* Assets.xcassets in Resources */,
+				CC000021B00B1E5CAFE01337 /* MCWP_ImportExport_Template.xlsx in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8A428F902F96769C00F0447B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC000003B00B1E5CAFE01337 /* MCWPApp.swift in Sources */,
+				CC000005B00B1E5CAFE01337 /* AppStore.swift in Sources */,
+				CC000008B00B1E5CAFE01337 /* Models.swift in Sources */,
+				CC00000AB00B1E5CAFE01337 /* CarePlanAndSF36.swift in Sources */,
+				CC00000EB00B1E5CAFE01337 /* AssessmentViews.swift in Sources */,
+				CC000010B00B1E5CAFE01337 /* CFAAssessmentScale.swift in Sources */,
+				CC000013B00B1E5CAFE01337 /* ScalesAndSupport.swift in Sources */,
+				CC000016B00B1E5CAFE01337 /* CarePlanAndSF36Views.swift in Sources */,
+				CC000019B00B1E5CAFE01337 /* TrendsReportsAndReview.swift in Sources */,
+				CC00001CB00B1E5CAFE01337 /* ImportExport.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		8A428F9D2F96769D00F0447B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = P5765S58KR;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.3;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8A428F9E2F96769D00F0447B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = P5765S58KR;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		8A428FA02F96769D00F0447B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = P5765S58KR;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.MCWP.MCWP-Text-Tool";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8A428FA12F96769D00F0447B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = P5765S58KR;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.MCWP.MCWP-Text-Tool";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8A428F8F2F96769C00F0447B /* Build configuration list for PBXProject "MCWP Text Tool" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8A428F9D2F96769D00F0447B /* Debug */,
+				8A428F9E2F96769D00F0447B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8A428F9F2F96769D00F0447B /* Build configuration list for PBXNativeTarget "MCWP Text Tool" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8A428FA02F96769D00F0447B /* Debug */,
+				8A428FA12F96769D00F0447B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8A428F8C2F96769C00F0447B /* Project object */;
+}
